@@ -17,6 +17,7 @@ Uso:
     python diario/diario.py nota 1 "sali antes por el dato de empleo"
     python diario/diario.py borrar 1
     python diario/diario.py ver
+    python diario/diario.py adv        (volumen por canasta del programa NOR y dispersión del mes)
     (todos aceptan --fecha AAAA-MM-DD; por defecto, hoy)
 
 Planilla: DIARIO_SHEET_URL en el .env de la raiz, con la URL de la aplicacion
@@ -49,6 +50,75 @@ MULTIPLICADOR = {"GGAL": 100, "RFX20": 1, "DLR": 1000,
 # Contratos que cotizan en dolares: su resultado va aparte (en US$) y no se suma al del dia en pesos
 # (23-oct-2026, a pedido: "en dolares dejalo aparte").
 EN_DOLARES = {"WTI"}
+
+
+# Programa NOR (2-dic-2026): cada canasta pide un volumen mensual y la "dispersion" es el % de ruedas
+# del mes en que se cumplio el ADV (volumen diario = mensual / ruedas del mes); hay que llegar al 70%.
+# Se cuentan los dos lados (cada ejecucion): asi la canasta Tasa de noviembre da 60, igual que el reporte.
+CANASTA = {"RFX20": "Renta Variable", "GGAL": "Renta Variable", "YPFD": "Renta Variable",
+           "PAMP": "Renta Variable", "CAUC": "Tasa", "DLR": "Dólar"}
+# Volumen total mensual pedido, del reporte de noviembre-2026. Si cambia, se edita aca.
+VOLUMEN_MENSUAL = {"Renta Variable": 1692, "Tasa": 54, "Dólar": 180}
+DISPERSION_MINIMA = 0.70
+# Dias habiles sin rueda. El 7-dic-2026 (puente turistico) falta confirmar que no haya mercado.
+FERIADOS = {"2026-11-10", "2026-11-23", "2026-12-07", "2026-12-08", "2026-12-25"}
+
+
+def ruedas(anio, mes):
+    from calendar import monthrange
+    dias = [date(anio, mes, d) for d in range(1, monthrange(anio, mes)[1] + 1)]
+    return [x for x in dias if x.weekday() < 5 and x.isoformat() not in FERIADOS]
+
+
+def volumen_dia(d):
+    """Contratos operados en el dia por canasta, contando entrada y salida de cada trade."""
+    v = {c: 0 for c in VOLUMEN_MENSUAL}
+    for t in d["trades"]:
+        c = CANASTA.get(t["instrumento"])
+        if c:
+            v[c] += t["cantidad"] * (2 if t.get("salida") is not None else 1)
+    return v
+
+
+def adv_diario(anio, mes):
+    n = len(ruedas(anio, mes))
+    return {c: -(-m // n) for c, m in VOLUMEN_MENSUAL.items()}   # redondeado para arriba
+
+
+def linea_adv(d):
+    f = date.fromisoformat(d["fecha"])
+    meta, v = adv_diario(f.year, f.month), volumen_dia(d)
+    return "  ADV del día: " + " · ".join(f"{c} {v[c]}/{meta[c]} {'OK' if v[c] >= meta[c] else 'falta ' + str(meta[c] - v[c])}"
+                                         for c in VOLUMEN_MENSUAL)
+
+
+def informe_adv(fecha):
+    f = date.fromisoformat(fecha)
+    todas = ruedas(f.year, f.month)
+    pasadas = [x for x in todas if x <= f]
+    meta = adv_diario(f.year, f.month)
+    necesarias = -(-int(DISPERSION_MINIMA * 100) * len(todas) // 100)
+    print(f"ADV {f.year}-{f.month:02d}: {len(todas)} ruedas en el mes, {len(pasadas)} hasta el {fecha}. "
+          f"Mínimo diario (ambos lados): " + ", ".join(f"{c} {meta[c]}" for c in meta))
+    cumplidas = {c: 0 for c in meta}
+    total = {c: 0 for c in meta}
+    for x in pasadas:
+        v = volumen_dia(cargar(x.isoformat()))
+        marcas = []
+        for c in meta:
+            total[c] += v[c]
+            ok = v[c] >= meta[c]
+            cumplidas[c] += ok
+            marcas.append(f"{c} {v[c]:>4} {'OK ' if ok else '-- '}")
+        print(f"  {x.isoformat()}  " + "  ".join(marcas))
+    restantes = len(todas) - len(pasadas)
+    for c in meta:
+        falta = max(0, necesarias - cumplidas[c])
+        estado = ("ya cumplida" if falta == 0 else
+                  f"faltan {falta} ruedas de {restantes} que quedan" + (" — YA NO LLEGA" if falta > restantes else ""))
+        print(f"  {c}: dispersión {cumplidas[c]}/{len(pasadas)} ruedas"
+              f" ({cumplidas[c] / len(pasadas):.0%} a la fecha); necesita {necesarias} de {len(todas)} ({estado})."
+              f" Volumen del mes {total[c]}/{VOLUMEN_MENSUAL[c]}")
 
 
 def etiqueta(inst):
@@ -211,6 +281,7 @@ def mostrar(d):
         print(f"  #{n} {he} {lado} {cant} {inst} a {pe}  {cola}" + (f"  | {nota}" if nota else ""))
     for rot, val in resumen(d):
         print(f"  {rot}: {val}")
+    print(linea_adv(d))
 
 
 def main():
@@ -226,7 +297,10 @@ def main():
     p = sub.add_parser("nota"); p.add_argument("n", type=int); p.add_argument("texto")
     p = sub.add_parser("borrar"); p.add_argument("n", type=int)
     sub.add_parser("ver")
+    sub.add_parser("adv")
     arg = a.parse_args()
+    if arg.orden == "adv":
+        return informe_adv(arg.fecha)
 
     d = cargar(arg.fecha)
     ahora = datetime.now().strftime("%H:%M")
