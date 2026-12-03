@@ -39,12 +39,23 @@ TradingView no tiene una API pública para manejar el gráfico. El truco es:
 
 ### Pasos
 
-1. **Clonar el MCP** y seguir su README para instalarlo:
-   `git clone https://github.com/LewisWJackson/tradingview-mcp-jackson`, después
-   `npm install`.
-2. **Registrarlo en la IA.** En Claude Code va en el archivo de configuración de
-   MCP (`.mcp.json` o el de usuario), con el nombre `tradingview` y el comando
-   `node` apuntando al archivo de entrada del servidor que indica el README.
+1. **Clonar el MCP** e instalarlo (hace falta Node.js 20 o más nuevo:
+   `node --version`):
+   ```
+   git clone https://github.com/LewisWJackson/tradingview-mcp-jackson
+   cd tradingview-mcp-jackson
+   npm install
+   ```
+   Si trae un `rules.example.json`, copiarlo como `rules.json` en la misma carpeta.
+2. **Registrarlo en la IA.** El archivo de entrada es `src/server.js`. En Claude
+   Code, desde una terminal (no desde adentro del chat):
+   ```
+   claude mcp add tradingview -s user -- node "C:\RUTA\COMPLETA\tradingview-mcp-jackson\src\server.js"
+   ```
+   Con la ruta absoluta real. Después **cerrar y volver a abrir Claude Code**: los
+   MCP se cargan solo al arrancar, así que si se instala en medio de una sesión
+   las herramientas `tv_*`, `chart_*` y `draw_*` no aparecen. Para verificar:
+   `claude mcp list` tiene que mostrar `tradingview` como conectado.
 3. **Un perfil de Chrome aparte, solo para esto.**
    - Crear una carpeta, por ejemplo `%USERPROFILE%\tv-cdp-profile`.
    - Abrir Chrome con:
@@ -68,6 +79,32 @@ TradingView no tiene una API pública para manejar el gráfico. El truco es:
    La IA lo corre antes de cada estudio y cada vez que se corta la conexión.
 5. **Probar.** Pedirle a la IA que corra `tv_health_check` y que lea 5 velas
    diarias de NASDAQ:GGAL.
+
+### Si no conecta: revisar en este orden
+
+1. **¿Chrome abrió el puerto?** Abrir en cualquier navegador
+   `http://127.0.0.1:9222/json/version`. Si no carga nada:
+   - Había un Chrome abierto con ese mismo perfil: cerrar esas ventanas y
+     relanzar.
+   - Falta `--user-data-dir`: desde Chrome 136, el puerto de depuración **se
+     ignora** con el perfil normal. Tiene que ser una carpeta aparte.
+   - En Mac el comando es
+     `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --remote-debugging-port=9222 --user-data-dir="$HOME/tv-cdp-profile" ...`
+2. **¿Hay un gráfico abierto?** El MCP busca una pestaña cuya dirección contenga
+   `tradingview.com/chart`. La portada de TradingView, una pestaña de login o
+   el Chrome de todos los días no sirven: el error es "No TradingView chart target
+   found".
+3. **¿La IA ve las herramientas?** Si dice que no tiene herramientas de
+   TradingView, el MCP no está registrado o no se reinició Claude Code (paso 2).
+   `claude mcp list` muestra si falló al arrancar; el error típico es una ruta
+   mal escrita a `server.js` o que falta el `npm install`.
+4. **Puerto abierto pero el MCP dice "connection refused".** El MCP se conecta a
+   `localhost` y en algunas máquinas eso va a IPv6 (`::1`), mientras Chrome
+   escucha solo en `127.0.0.1`. Solución: en `src/connection.js` y
+   `src/core/tab.js`, cambiar `CDP_HOST = 'localhost'` por
+   `CDP_HOST = '127.0.0.1'` y reiniciar Claude Code.
+5. **No usar `tv_launch`** para abrirlo: busca la app de escritorio y con la web
+   falla (ver abajo).
 
 ### Lo que aprendimos a los golpes
 
