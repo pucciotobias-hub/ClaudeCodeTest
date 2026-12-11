@@ -71,12 +71,23 @@ def ruedas(anio, mes):
 
 
 def volumen_dia(d):
-    """Contratos operados en el dia por canasta, contando entrada y salida de cada trade."""
+    """Contratos operados en el dia por canasta, contando entrada y salida de cada trade.
+    11-dic-2026: la salida de un trade abierto otro dia cuenta en el dia en que se cerro
+    ("fecha_salida", que pone `cerrar` con --fecha), no en el de la entrada: el ADV del
+    broker mira lo que se opero cada rueda."""
     v = {c: 0 for c in VOLUMEN_MENSUAL}
     for t in d["trades"]:
         c = CANASTA.get(t["instrumento"])
         if c:
-            v[c] += t["cantidad"] * (2 if t.get("salida") is not None else 1)
+            sale_hoy = t.get("salida") is not None and t.get("fecha_salida", d["fecha"]) == d["fecha"]
+            v[c] += t["cantidad"] * (2 if sale_hoy else 1)
+    for ruta in TRADES.glob("*.json"):   # salidas de hoy de trades abiertos otros dias
+        if ruta.stem == d["fecha"]:
+            continue
+        for t in json.loads(ruta.read_text(encoding="utf-8"))["trades"]:
+            c = CANASTA.get(t["instrumento"])
+            if c and t.get("salida") is not None and t.get("fecha_salida") == d["fecha"]:
+                v[c] += t["cantidad"]
     return v
 
 
@@ -324,6 +335,8 @@ def main():
             t["cantidad"] = cant
             print(f"Cierre parcial: quedan {resto['cantidad']} contratos abiertos como trade #{resto['n']}.")
         t.update(salida=numero(arg.precio), hora_salida=arg.hora or ahora)
+        if arg.fecha != date.today().isoformat():   # cierre hoy de un trade de otro dia (ver volumen_dia)
+            t["fecha_salida"] = date.today().isoformat()
         if arg.nota:
             t["nota"] = (t.get("nota", "") + " · " + arg.nota).strip(" ·")
     elif arg.orden == "nota":
