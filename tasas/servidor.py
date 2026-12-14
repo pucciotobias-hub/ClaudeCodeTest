@@ -1,6 +1,6 @@
 """Tablero de tasas de los futuros de A3 (ex Matba Rofex), en vivo.
 
-Lee la pagina publica "A3 - Realtime" (mtr.primary.ventures), que entrega sin
+Lee la pagina publica "A3 - Realtime" (visordeprecios.a3mercados.com.ar; hasta dic-2026 mtr.primary.ventures), que entrega sin
 login las puntas, el ultimo, el volumen y el interes abierto de los futuros
 financieros: la lista de contratos sale de /api/v2/ref-data y los precios llegan
 por websocket. No tiene API documentada: si cambian el formato, esto se rompe y
@@ -31,9 +31,9 @@ import websockets
 PUERTO = 8766
 DIR = Path(__file__).resolve().parent
 HISTORIA = DIR / "historia"
-ORIGEN = "https://mtr.primary.ventures"
+ORIGEN = "https://visordeprecios.a3mercados.com.ar"
 URL_REF = ORIGEN + "/api/v2/ref-data"
-URL_WS = "wss://mtr.primary.ventures/ws?session_id=&conn_id="
+URL_WS = "wss://visordeprecios.a3mercados.com.ar/ws?session_id=&conn_id="
 PING_SEG = 40  # el mismo intervalo que usa la pagina
 
 # Orden de los campos de un tick "M:" (sale de applyData en el main.js de la pagina).
