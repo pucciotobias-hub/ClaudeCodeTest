@@ -51,6 +51,11 @@ def main():
         fecha = datetime.datetime.fromtimestamp(v[0], datetime.timezone.utc).strftime("%Y-%m-%d")
         if fecha <= viernes and v[5] is not None:
             filas.append([fecha] + [round(x, 4) for x in v[1:5]] + [int(v[5])])
+    # El 2026-12-28 el chart decia "1D" pero tenia velas de 15 minutos: el control de
+    # arriba lo dejaba pasar. En diario hay una sola vela por fecha.
+    if len({f[0] for f in filas}) != len(filas):
+        raise SystemExit("El chart dice diario pero trae varias velas por dia (feed pegado en intradia): "
+                         "recargar la pagina del chart y repetir. No se toca el JSON.")
     filas = filas[-CANTIDAD:]
     if len(filas) < 30 or filas[-1][0] != viernes:
         raise SystemExit(f"Velas incompletas ({len(filas)}, ultima {filas[-1][0] if filas else '-'}): no se toca el JSON.")
