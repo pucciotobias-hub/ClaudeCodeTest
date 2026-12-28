@@ -1,0 +1,1139 @@
+{
+ "semana": "21 al 24 de diciembre de 2026",
+ "generado": "2026-12-28 12:15 ART",
+ "titular": "GGAL frenó en 32.92 mientras el riesgo país bajaba de 800",
+ "ggal": {
+  "cierre": 31.96,
+  "var_semana": -0.1,
+  "cierre_previo": 32.0,
+  "maximo": 32.92,
+  "minimo": 31.51,
+  "ema20": 29.97,
+  "rsi": 61.7,
+  "volumen_rel": "64% del promedio de 4 semanas (semana de 4 ruedas, la última de media jornada)"
+ },
+ "resumen": [
+  {
+   "tema": "La semana",
+   "dato": "−0,1%",
+   "tono": "neutro",
+   "grafico": "semana",
+   "titulo": "Pausa después de subir 13,9% la semana anterior",
+   "texto": "GGAL cerró 32.24, 32.52, 32.07 y 31.96: terminó casi donde había cerrado el viernes 18 (32.00). El martes 22 tocó 32.92, el precio más alto desde fines de octubre, y después recortó tres ruedas. Venía de subir de 28.09 a 32.00 entre el 14 y el 18-dic. El volumen bajó: 64% del promedio de las cuatro semanas anteriores, en una semana de cuatro ruedas con Navidad."
+  },
+  {
+   "tema": "Técnico",
+   "dato": "30.79 – 32.92",
+   "tono": "positivo",
+   "titulo": "Hizo un máximo nuevo en 32.92 y recortó con poco volumen",
+   "texto": "En diciembre el corto plazo dio vuelta: desde el 15-dic hace máximos y mínimos cada vez más altos y está arriba del promedio de 20 días (29.97), que sube todos los días. El martes 22 hizo un techo en 32.92 y el recorte de tres ruedas fue con volumen en baja. Quedó entre el soporte de 30.79 y la resistencia de 32.92. La baja de fondo, que arrancó en junio en 58.14, sigue vigente."
+  },
+  {
+   "tema": "Empresa",
+   "dato": "Masventas",
+   "tono": "neutro",
+   "titulo": "Sin anuncios de Galicia en la semana; GGAL quedó entre los ADR en baja",
+   "texto": "La empresa no anunció nada entre el 21 y el 24: ni declaraciones de la gerencia, ni dividendo confirmado, ni cambios de recomendación. GGAL hizo −0,1% mientras el Merval subía 2,4% y YPF 4,6%. Del 17-dic quedó la noticia de que Banco Galicia se queda con los depósitos de Banco Masventas, un banco chico de Salta y Jujuy suspendido por el BCRA."
+  },
+  {
+   "tema": "Argentina",
+   "dato": "791",
+   "tono": "positivo",
+   "titulo": "El riesgo país bajó de 800 y las reservas tocaron el máximo desde 2019",
+   "texto": "El riesgo país terminó en 791, el nivel más bajo desde fines de octubre, con los bonos en dólares subiendo 1% en la semana. Las reservas llegaron a US$ 52.978 millones y el BCRA compró dólares siete ruedas seguidas. Milei dijo en cadena nacional que el país tendrá US$ 120.000 millones para frenar una corrida en 2027, cifra que el mercado tomó con cautela, y el Tesoro le pagó US$ 332 millones al FMI."
+  },
+  {
+   "tema": "Afuera",
+   "dato": "PCE núcleo 3,4%",
+   "tono": "negativo",
+   "titulo": "La inflación que mira la Fed subió al máximo desde 2023 y se espera otra suba en enero",
+   "texto": "El miércoles 23 el índice PCE de noviembre dio 3,8% anual y el núcleo subió a 3,4%, el más alto desde noviembre de 2023. El mercado le da 85% de chances a otra suba de la Fed en enero. Igual el S&P 500 ganó 1,8% en la semana. La tasa a 10 años cerró en 5,03%, arriba de 5% toda la semana."
+  }
+ ],
+ "mercados": [
+  {
+   "ticker": "GGAL",
+   "nombre": "Galicia ADR",
+   "cierre": 31.96,
+   "var": -0.1
+  },
+  {
+   "ticker": "ARGT",
+   "nombre": "ETF Argentina",
+   "cierre": 73.89,
+   "var": 2.6
+  },
+  {
+   "ticker": "EWZ",
+   "nombre": "ETF Brasil",
+   "cierre": 30.32,
+   "var": 2.2
+  },
+  {
+   "ticker": "SPY",
+   "nombre": "S&P 500",
+   "cierre": 740.23,
+   "var": 1.8
+  },
+  {
+   "ticker": "DXY",
+   "nombre": "Índice dólar",
+   "cierre": 106.12,
+   "var": -0.3
+  },
+  {
+   "ticker": "US10Y",
+   "nombre": "Tasa 10 años EE.UU.",
+   "cierre": 5.03,
+   "var": 0.9
+  }
+ ],
+ "mercados_nota": "GGAL se quedó atrás: −2,7 pp contra ARGT, en una semana en que subió todo lo argentino. Es la contracara de la semana anterior, cuando GGAL hizo +13,9% y ARGT +4,4%.",
+ "noticias": [
+  {
+   "bloque": "Grupo Galicia",
+   "titulo": "GGAL cerró la semana en baja mientras el Merval subía 2,4%",
+   "detalle": "En el balance semanal, el ADR de Grupo Galicia figura entre los pocos en baja (−0,1%), con Mercado Libre (+5%), YPF (+4,6%) y Pampa (+3,7%) arriba. Después de la suba de 13,9% de la semana anterior, la acción hizo una pausa mientras el resto del mercado seguía.",
+   "impacto": "neutro",
+   "magnitud": "bajo",
+   "explicacion": "El Merval es el índice de las principales acciones argentinas. Cuando una acción que venía subiendo mucho se frena mientras el resto sigue, suele ser porque algunos inversores toman ganancia, no por una noticia mala de la empresa.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
+   "fecha": "25-dic"
+  },
+  {
+   "bloque": "Grupo Galicia",
+   "titulo": "Galicia se queda con los depósitos de Banco Masventas, suspendido por el BCRA",
+   "detalle": "Es de la semana anterior (17-dic), que no tuvo reporte semanal. El BCRA suspendió 30 días a Masventas (dos sucursales en Salta y Jujuy, cerca de 0,01% del sistema) y Banco Galicia asumirá todos sus depósitos, con un aporte del seguro de depósitos; la operación todavía tiene que aprobarse.",
+   "impacto": "neutro",
+   "magnitud": "bajo",
+   "explicacion": "Cuando un banco chico tiene problemas, el BCRA busca que otro banco más grande se haga cargo de los depositantes para que nadie pierda su plata. Para Galicia suma clientes en el norte, pero es tan chico que casi no cambia sus números.",
+   "fuente": "BCRA",
+   "url": "https://www.bcra.gob.ar/noticias/la-sefyc-suspendio-al-banco-masventas/",
+   "fecha": "17-dic"
+  },
+  {
+   "bloque": "Grupo Galicia",
+   "titulo": "La mora bajó a 7,28% en octubre, pero sin los créditos sacados del balance habría subido",
+   "detalle": "El Informe sobre Bancos del BCRA (18-dic) dio una mora del crédito privado de 7,28% (−0,21 puntos) y de 11,71% en familias, tercera baja seguida. Pero los bancos pasaron créditos impagos a fuera del balance: sin ese efecto la mora habría subido a cerca de 7,66%.",
+   "impacto": "neutro",
+   "magnitud": "medio",
+   "explicacion": "La mora es la parte de los préstamos que la gente no está pagando. Es lo que más castigó a los bancos este año. Si baja solo porque los créditos malos se sacan de los libros, el problema de fondo no se resolvió, y por eso el dato no termina de ser una buena noticia.",
+   "fuente": "Ámbito",
+   "url": "https://www.ambito.com/la-morosidad-octubre-pero-el-bcra-revelo-el-impacto-los-creditos-retirados-del-balance-n6357869",
+   "fecha": "20-dic"
+  },
+  {
+   "bloque": "Argentina",
+   "titulo": "El riesgo país bajó de 800 y tocó el nivel más bajo desde fines de octubre",
+   "detalle": "Cerró la semana en 791 puntos, con los bonos en dólares subiendo 1% en promedio y el Merval 2,4%. En diciembre los Globales suben 8%. El dólar mayorista terminó en $1.630 (+0,4%).",
+   "impacto": "positivo",
+   "magnitud": "alto",
+   "explicacion": "El riesgo país mide cuánto más que EE.UU. le piden los inversores a la Argentina para prestarle. Si baja, los bonos valen más, y los bancos tienen muchos bonos del Estado. También es la señal que miran los fondos de afuera para volver a comprar acciones argentinas.",
+   "fuente": "Infobae",
+   "url": "https://www.infobae.com/economia/2026/12/25/las-acciones-y-los-bonos-consolidaron-el-rebote-de-diciembre-y-anotaron-sus-precios-mas-altos-en-dos-meses/",
+   "fecha": "25-dic"
+  },
+  {
+   "bloque": "Argentina",
+   "titulo": "Milei anunció un \"muro\" de US$ 120.000 millones para frenar una corrida en 2027",
+   "detalle": "En cadena nacional el martes 22 enumeró seis fuentes: swaps con EE.UU. y China (US$ 20.000 M cada uno), compras del BCRA (US$ 20.000 M), superávit comercial (US$ 30.000 M), inversiones del RIGI y dólar futuro (US$ 15.000 M cada uno). Los analistas marcan que la mayor parte son líneas condicionadas o proyecciones, no dólares disponibles.",
+   "impacto": "positivo",
+   "magnitud": "medio",
+   "explicacion": "En años de elecciones la gente compra más dólares y eso presiona al peso. El gobierno quiso mostrar que tiene con qué responder. Para un banco, un dólar tranquilo significa tasas más bajas y más crédito, pero el mercado quiere ver dólares reales, no promesas.",
+   "fuente": "Ámbito",
+   "url": "https://ambito.com/economia/javier-milei-argentina-contara-us120000-millones-2027-cualquier-intento-desestabilizacion-cambiaria-n6358880",
+   "fecha": "22-dic"
+  },
+  {
+   "bloque": "Argentina",
+   "titulo": "Las reservas llegaron a US$ 52.978 millones, el máximo desde 2019",
+   "detalle": "El BCRA compró dólares siete ruedas seguidas hasta el miércoles 23 (US$ 651 millones en diciembre, US$ 17.131 millones en el año) y el jueves no compró. A la suba también ayudó un desembolso del BID de unos US$ 250 millones.",
+   "impacto": "positivo",
+   "magnitud": "medio",
+   "explicacion": "Las reservas son los dólares que tiene el BCRA para pagar deuda y calmar el dólar. Con un pago grande a bonistas en enero, que suban le da tranquilidad al mercado, y eso ayuda a bonos y bancos.",
+   "fuente": "Los Andes",
+   "url": "https://www.losandes.com.ar/economia/el-banco-central-corto-una-racha-compradora-siete-dias-pero-las-reservas-tocaron-un-record-siete-anos-n6019172",
+   "fecha": "24-dic"
+  },
+  {
+   "bloque": "Argentina",
+   "titulo": "El gobierno explicó cómo pagará unos US$ 4.500 millones a bonistas en enero",
+   "detalle": "El secretario de Finanzas, Federico Furiase, detalló el miércoles 23 las fuentes: US$ 1.400 M de caja, US$ 1.000 M de organismos, US$ 340 M de la privatización de AySA y el resto comprando dólares al BCRA con los pesos del superávit. El jueves 24 el Tesoro pagó US$ 332 millones al FMI.",
+   "impacto": "positivo",
+   "magnitud": "medio",
+   "explicacion": "El 9 de enero vence el pago de capital e intereses de los bonos Bonares y Globales. Mostrar de dónde sale la plata baja el miedo a que no se pague, y eso sostiene el precio de los bonos, que los bancos tienen en cartera.",
+   "fuente": "Swissinfo (EFE)",
+   "url": "https://www.swissinfo.ch/spa/argentina-asegura-saber-c%c3%b3mo-pagar-el-abultado-vencimiento-de-deuda-de-enero-de-2027/92591170",
+   "fecha": "23-dic"
+  },
+  {
+   "bloque": "EE.UU. y global",
+   "titulo": "La inflación PCE núcleo subió a 3,4%, la más alta desde 2023",
+   "detalle": "El índice general de noviembre dio 3,8% anual (+0,1% en el mes) y el núcleo 3,4% (+0,2%). El mercado le da 85% de probabilidad a una suba de la Fed en la reunión del 26-27 de enero, a 4,25–4,50%.",
+   "impacto": "negativo",
+   "magnitud": "alto",
+   "explicacion": "El PCE es la medida de inflación que más mira la Fed, el banco central de EE.UU. Si sube, la Fed sube la tasa, los bonos americanos rinden más y a los inversores les conviene menos arriesgarse en Argentina. También encarece la deuda que el país necesita para 2027.",
+   "fuente": "Fox Business",
+   "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation",
+   "fecha": "23-dic"
+  },
+  {
+   "bloque": "EE.UU. y global",
+   "titulo": "Wall Street sumó su segunda semana en alza: S&P 500 +1,8%",
+   "detalle": "El S&P 500 cerró el jueves 24 en 7.430,93 (+0,7% en la media rueda) y quedó a menos de 5% de su máximo histórico. Subió a pesar del dato de inflación del miércoles.",
+   "impacto": "positivo",
+   "magnitud": "bajo",
+   "explicacion": "Cuando Wall Street sube, los fondos están más dispuestos a comprar acciones de países riesgosos como Argentina. Esta semana ayudó a lo argentino, aunque GGAL no acompañó.",
+   "fuente": "La Nación (AP)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/",
+   "fecha": "24-dic"
+  }
+ ],
+ "tecnico": {
+  "tendencia": "alcista",
+  "tendencia_texto": "de corto, desde 24.66 (25-nov) hasta 32.92 (22-dic); la baja de fondo desde 58.14 (17-jun) sigue",
+  "frase": "Hizo un techo en 32.92 el martes 22 y recortó hasta 31.96, entre el soporte de 30.79 y la resistencia de 32.92, arriba del promedio de 20 días (29.97).",
+  "techo": {
+   "nivel": 32.92,
+   "si": "Si cierra arriba de 32.92, hace un máximo nuevo de la suba y el próximo techo es 34.57."
+  },
+  "piso": {
+   "nivel": 30.79,
+   "si": "Si cierra dos días seguidos debajo de 30.79, el recorte pasa a ser una corrección hacia 29.43."
+  },
+  "texto": "La baja de fondo arrancó en 58.14 (17-jun) y el promedio de 200 días (41.67) sigue bajando. Pero en diciembre el corto plazo dio vuelta: el 15 y el 16-dic cerró dos veces arriba de 29.57 (el máximo del 1-dic) y el 18-dic pasó 30.81 (el máximo del 12-nov). Desde el 25-nov los mínimos vienen subiendo (24.66, 25.58, 26.19, 26.63, 27.49, 28.07, 29.26, 30.60, 31.51) y los máximos también, hasta 32.92 el 22-dic. En la semana: el lunes 21 bajó a 31.51 en el día y cerró 32.24; el martes 22 tocó 32.92 y cerró 32.52; el miércoles y el jueves (media rueda) bajó a 32.07 y 31.96. El jueves hizo el primer mínimo más bajo que el anterior desde el 14-dic (31.66 contra 31.90), con volumen en baja (1,64 M, 1,16 M y 0,32 M). 31.51, el mínimo del lunes, es la primera señal a mirar si sigue bajando. El mapa se cambió entero en la apertura del 28-dic: salieron 29.57, 31.03 y 24.66. RSI 61,7, sin llegar a 70 y sin divergencia.",
+  "niveles": [
+   {
+    "tipo": "Resistencia 2",
+    "nivel": 34.57,
+    "que": "Mínimo del 19-oct-2026, que antes fue soporte. Reacciones: 15-oct y 29-oct."
+   },
+   {
+    "tipo": "Resistencia 1",
+    "nivel": 32.92,
+    "que": "Máximo del 22-dic-2026, el techo de la suba. Reacciones: 23-oct-2025, 2-nov-2026 y 21-dic-2026."
+   },
+   {
+    "tipo": "Soporte 1",
+    "nivel": 30.79,
+    "que": "Mínimo del 2-nov-2026. Reacciones: 5-nov, 12-nov y 18-dic (bajó a 30.60 y cerró 32.00)."
+   },
+   {
+    "tipo": "Soporte 2",
+    "nivel": 29.43,
+    "que": "Mínimo del 5-nov-2026. Reacciones: 5-nov, 16-nov, 27-nov y 16-dic (bajó a 29.26 y cerró 30.80 al día siguiente)."
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "dia": "Mié 30",
+   "evento": "EE.UU.: minutas de la reunión de la Fed del 9-dic",
+   "por_que": "Muestran cuántos miembros quieren seguir subiendo la tasa. Con el núcleo del PCE en 3,4%, un tono duro refuerza la suba de enero y pesa sobre lo argentino."
+  },
+  {
+   "dia": "Jue 31",
+   "evento": "Argentina: bancos cerrados por asueto (lo dio el BCRA y adhirieron las cámaras bancarias)",
+   "por_que": "En Buenos Aires casi no hay actividad; el ADR opera en Nueva York con poco volumen, y en ruedas finas un movimiento chico puede mover el precio más de lo normal."
+  },
+  {
+   "dia": "Vie 1",
+   "evento": "Año Nuevo: mercados cerrados en Argentina y EE.UU.",
+   "por_que": "La semana tiene cuatro ruedas en Nueva York y la última del año es el jueves 31."
+  }
+ ],
+ "escenarios": [
+  {
+   "nombre": "Sigue la suba",
+   "sesgo": "alcista",
+   "gatillo": "1 cierre > 32.92",
+   "lectura": "A favor de la tendencia corta alcanza con uno: máximo nuevo de la suba y camino a la resistencia de 34.57 (+8,2%). 32.92 es el máximo exacto del 22-dic, el precio donde más fácil es que falle."
+  },
+  {
+   "nombre": "Descanso",
+   "sesgo": "rango",
+   "gatillo": "entre 30.79 y 32.92",
+   "lectura": "El recorte de tres ruedas con volumen en baja se lee como un descanso de la suba. Un cierre debajo de 31.51 (mínimo del 21-dic) sería la primera vela que corta la serie de mínimos crecientes, sin ser todavía un soporte roto."
+  },
+  {
+   "nombre": "Corrección",
+   "sesgo": "bajista",
+   "gatillo": "2 cierres < 30.79",
+   "lectura": "Contra la tendencia corta hacen falta dos cierres. Con uno solo es una corrección sin confirmar; con dos, el camino es el promedio de 20 días (~30.0, subiendo) y el soporte de 29.43 (−7,9%). Un cierre debajo de 29.43 devolvería todo lo ganado desde el 15-dic."
+  }
+ ],
+ "panorama": {
+  "donde": "GGAL cerró la semana corta en 31.96, 0,1% abajo del viernes 18 (32.00), después de tocar 32.92 el martes. Quedó entre el soporte de 30.79 (−3,7%) y la resistencia de 32.92 (+3,0%), 6,6% arriba del promedio de 20 días (29.97).",
+  "factores": [
+   {
+    "factor": "Riesgo país",
+    "dato": "791",
+    "efecto": "positivo",
+    "explica": "Mide cuánto más que EE.UU. paga Argentina para endeudarse. Bajó de 800 por primera vez desde octubre: los bonos que tienen los bancos valen más y los fondos de afuera miran de nuevo a lo argentino."
+   },
+   {
+    "factor": "Reservas y pago de enero",
+    "dato": "US$ 52.978 M",
+    "efecto": "positivo",
+    "explica": "Son los dólares del BCRA. Están en el máximo desde 2019 y el gobierno ya explicó cómo pagará los US$ 4.500 millones de enero. Menos miedo a un default es mejor para todo el sistema financiero."
+   },
+   {
+    "factor": "Fed e inflación de EE.UU.",
+    "dato": "PCE núcleo 3,4% · 10 años 5,03%",
+    "efecto": "negativo",
+    "explica": "La inflación de EE.UU. sigue subiendo y se espera otra suba de tasa en enero. Con los bonos americanos rindiendo más de 5%, a los inversores les conviene menos arriesgarse en Argentina."
+   },
+   {
+    "factor": "Pausa propia",
+    "dato": "−2,7 pp vs ARGT",
+    "efecto": "neutro",
+    "explica": "GGAL había subido 13,9% la semana anterior, mucho más que el resto. Esta semana se frenó mientras lo argentino subía: es la toma de ganancia típica después de una suba fuerte, sin noticia de la empresa."
+   }
+  ],
+  "mirar": [
+   {
+    "que": "Si cierra arriba de 32.92",
+    "por_que": "Hace un máximo nuevo de la suba de diciembre y el próximo techo es la resistencia de 34.57."
+   },
+   {
+    "que": "Si cierra dos días seguidos debajo de 30.79",
+    "por_que": "El recorte pasaría a ser una corrección, con el soporte de 29.43 como próximo piso. Antes, un cierre debajo de 31.51 es la primera señal."
+   },
+   {
+    "que": "Las minutas de la Fed, el miércoles 30",
+    "por_que": "Dicen cuán decidida está la Fed a seguir subiendo la tasa en 2027, lo que más pesa sobre lo argentino desde afuera."
+   },
+   {
+    "que": "El pago a bonistas del 9 de enero",
+    "por_que": "Son unos US$ 4.500 millones. Si se confirma sin sobresaltos, ayuda a que el riesgo país siga abajo de 800. No hay licitaciones del Tesoro en la semana."
+   }
+  ],
+  "glosario": [
+   {
+    "termino": "Soporte",
+    "que": "Un precio donde antes la acción dejó de bajar porque aparecieron compradores."
+   },
+   {
+    "termino": "Resistencia",
+    "que": "Un precio donde antes la acción dejó de subir porque aparecieron vendedores."
+   },
+   {
+    "termino": "Promedio de 20 días",
+    "que": "El precio promedio de las últimas 20 ruedas (con más peso en las recientes): si la acción está arriba y el promedio sube, el corto plazo es alcista."
+   },
+   {
+    "termino": "Riesgo país",
+    "que": "La tasa extra que pagan los bonos argentinos sobre los de EE.UU., en puntos: 800 puntos son 8% por año de más."
+   },
+   {
+    "termino": "Swap",
+    "que": "Un acuerdo entre bancos centrales para prestarse monedas: es un respaldo que se puede usar con condiciones, no dólares que ya están en la caja."
+   }
+  ]
+ },
+ "notas": "No hay informes de cierre del 15 al 24-dic (8 ruedas sin estudio; el 25-dic, feriado) ni reporte semanal del 21-dic: el mapa de niveles es el de la apertura del 28-dic, que rearmó todo, y la EMA20 (29.97) y el RSI14 (61,7) al 24-dic salen de ese informe. Por eso entran en 'Grupo Galicia' dos noticias de la semana anterior (Masventas, 17-dic, y la mora de octubre, informe del 18-dic, nota del 20-dic), marcadas con su fecha. La semana tuvo 4 ruedas (25-dic feriado) y la variación es contra el viernes 18 (32.00). Volumen: 4,80 millones en 4 ruedas contra 7,49 millones de promedio semanal de las 4 semanas anteriores (64%). Feed: al pasar a ARGT el chart siguió mostrando las velas de GGAL; un reload tiró la conexión CDP y se relanzó Chrome con relanzar_chrome_cdp.ps1, después todos los tickers leyeron bien (símbolo y 1D verificados). DXY: el feed fecha algunas velas un día antes; el cierre del 24-dic (106.123) coincide con la apertura del 28-dic. Grupo Galicia: buscado 'Galicia dividendo diciembre 2026', 'GGAL ex-dividend date December 2026 monthly dividend' y 'Grupo Financiero Galicia dividendo cuotas hecho relevante 2026' (ningún corte ni pago con fecha de diciembre: los agregadores no coinciden y el último aviso oficial encontrado es el de abril-mayo), 'Fabián Kon Galicia diciembre 2026' y 'Kon Galicia entrevista crédito mora 2027' (sin declaraciones en la semana; solo notas viejas), 'Naranja X mora diciembre 2026' (nada), 'Galicia precio objetivo banco recomendación diciembre 2026' (JPMorgan bajó el objetivo a US$ 43 el 14-dic según iProUP, pero la nota no abrió: no se carga), 'BCRA encajes bancos medida diciembre 2026' (sin normas nuevas en la semana), 'Banco Galicia diciembre 2026' y 'bancos argentinos ADR semana Navidad' con medios argentinos (solo promociones y el balance anual del 28-dic: Galicia −38,1% en 2026). Riesgo país del 24-dic: Infobae da 791, La Nación 792. Brasil: EWZ +2,2% con Wall Street, sin noticia propia: no va bloque. Licitaciones: el script del cronograma respondió 'sin fechas en ese rango' (el cronograma es de 2026; la próxima licitación será en enero de 2027 y no tiene fecha publicada en ese PDF). El 31-dic sin operaciones en BYMA aparece en resúmenes del buscador, pero la nota abierta (La Nación) solo confirma el cierre de los bancos: en la agenda va solo eso. El 9-ene-2027 cae sábado: la fecha efectiva del pago puede correrse.",
+ "velas_fuente": "Velas diarias del ADR (apertura, maximo, minimo, cierre, volumen). Promedio de 20 dias, RSI14 y volumen relativo calculados en la pagina.",
+ "velas": [
+  [
+   "2026-08-05",
+   48.72,
+   49.75,
+   48.18,
+   48.36,
+   660357
+  ],
+  [
+   "2026-08-06",
+   48.08,
+   48.54,
+   46.595,
+   46.73,
+   695934
+  ],
+  [
+   "2026-08-07",
+   47.26,
+   47.515,
+   45.58,
+   46.18,
+   714738
+  ],
+  [
+   "2026-08-10",
+   46.18,
+   46.59,
+   45.53,
+   46.42,
+   573602
+  ],
+  [
+   "2026-08-11",
+   46.9,
+   47.75,
+   43.87,
+   44.53,
+   1263445
+  ],
+  [
+   "2026-08-12",
+   44.41,
+   44.825,
+   43.6,
+   44.22,
+   765889
+  ],
+  [
+   "2026-08-13",
+   44.18,
+   45.305,
+   43.53,
+   44.99,
+   800023
+  ],
+  [
+   "2026-08-14",
+   45.15,
+   45.2099,
+   43.37,
+   43.37,
+   596551
+  ],
+  [
+   "2026-08-17",
+   43.72,
+   43.99,
+   43,
+   43.42,
+   505215
+  ],
+  [
+   "2026-08-18",
+   43,
+   43.32,
+   41.8,
+   42.12,
+   920226
+  ],
+  [
+   "2026-08-19",
+   42,
+   42.82,
+   40.89,
+   41.47,
+   885805
+  ],
+  [
+   "2026-08-20",
+   42.59,
+   42.59,
+   40.6,
+   41,
+   1895423
+  ],
+  [
+   "2026-08-21",
+   41.18,
+   42.44,
+   41.13,
+   41.45,
+   1758005
+  ],
+  [
+   "2026-08-24",
+   41.12,
+   44,
+   41.12,
+   43.45,
+   1215477
+  ],
+  [
+   "2026-08-25",
+   43.66,
+   44.28,
+   42.5,
+   44.2,
+   796405
+  ],
+  [
+   "2026-08-26",
+   44.36,
+   45.2,
+   43.415,
+   43.91,
+   1005410
+  ],
+  [
+   "2026-08-27",
+   43.99,
+   44.405,
+   42.63,
+   42.91,
+   690253
+  ],
+  [
+   "2026-08-28",
+   43.04,
+   43.335,
+   41.69,
+   42.24,
+   787490
+  ],
+  [
+   "2026-08-31",
+   42.5,
+   44.57,
+   42.5,
+   43.75,
+   1095737
+  ],
+  [
+   "2026-09-01",
+   43.35,
+   45.08,
+   42.92,
+   44.29,
+   752689
+  ],
+  [
+   "2026-09-02",
+   44.28,
+   45.14,
+   43.975,
+   45.01,
+   793526
+  ],
+  [
+   "2026-09-03",
+   44.72,
+   46.09,
+   44.02,
+   44.63,
+   615791
+  ],
+  [
+   "2026-09-04",
+   44.56,
+   44.9481,
+   43.82,
+   44.36,
+   481940
+  ],
+  [
+   "2026-09-08",
+   44.6,
+   44.67,
+   43.5,
+   44.12,
+   761880
+  ],
+  [
+   "2026-09-09",
+   43.99,
+   44.785,
+   43.0806,
+   44.49,
+   425550
+  ],
+  [
+   "2026-09-10",
+   43.63,
+   45.72,
+   43.63,
+   44.72,
+   1017818
+  ],
+  [
+   "2026-09-11",
+   45,
+   45.42,
+   43.165,
+   43.86,
+   739390
+  ],
+  [
+   "2026-09-14",
+   43.48,
+   43.87,
+   42.65,
+   42.96,
+   773802
+  ],
+  [
+   "2026-09-15",
+   42.7,
+   43.075,
+   41.94,
+   42.14,
+   689556
+  ],
+  [
+   "2026-09-16",
+   42.19,
+   42.86,
+   41.58,
+   42.27,
+   364905
+  ],
+  [
+   "2026-09-17",
+   43,
+   43.09,
+   42.365,
+   42.62,
+   379014
+  ],
+  [
+   "2026-09-18",
+   42.2,
+   42.425,
+   41.5,
+   41.76,
+   524697
+  ],
+  [
+   "2026-09-21",
+   42.05,
+   42.2,
+   41.33,
+   41.76,
+   456205
+  ],
+  [
+   "2026-09-22",
+   41.54,
+   41.918,
+   40.275,
+   41.25,
+   929594
+  ],
+  [
+   "2026-09-23",
+   41.11,
+   42.01,
+   39.93,
+   39.99,
+   1022555
+  ],
+  [
+   "2026-09-24",
+   39.83,
+   40.44,
+   39.28,
+   39.59,
+   940052
+  ],
+  [
+   "2026-09-25",
+   40,
+   40,
+   38.74,
+   38.74,
+   605698
+  ],
+  [
+   "2026-09-28",
+   38.09,
+   38.53,
+   36.73,
+   36.98,
+   1079477
+  ],
+  [
+   "2026-09-29",
+   37.02,
+   37.83,
+   36.56,
+   37.02,
+   729993
+  ],
+  [
+   "2026-09-30",
+   37.15,
+   38.04,
+   36.685,
+   37.24,
+   850192
+  ],
+  [
+   "2026-10-01",
+   37,
+   37.225,
+   35.21,
+   36.07,
+   1697295
+  ],
+  [
+   "2026-10-02",
+   36.17,
+   36.68,
+   35.655,
+   35.89,
+   848794
+  ],
+  [
+   "2026-10-05",
+   37.2,
+   38.615,
+   37.2,
+   38.25,
+   1823913
+  ],
+  [
+   "2026-10-06",
+   38.5,
+   38.84,
+   38.05,
+   38.18,
+   1398868
+  ],
+  [
+   "2026-10-07",
+   37.62,
+   37.65,
+   36.77,
+   37.05,
+   941879
+  ],
+  [
+   "2026-10-08",
+   36.51,
+   38.04,
+   36.51,
+   36.76,
+   1111671
+  ],
+  [
+   "2026-10-09",
+   37.07,
+   37.5987,
+   36.45,
+   36.81,
+   805732
+  ],
+  [
+   "2026-10-12",
+   36.82,
+   37.15,
+   36.57,
+   36.78,
+   376283
+  ],
+  [
+   "2026-10-13",
+   36.945,
+   37.63,
+   36.57,
+   36.79,
+   859347
+  ],
+  [
+   "2026-10-14",
+   36.24,
+   36.63,
+   35.46,
+   35.55,
+   701547
+  ],
+  [
+   "2026-10-15",
+   35.3,
+   36.575,
+   34.7,
+   36.47,
+   941303
+  ],
+  [
+   "2026-10-16",
+   36.61,
+   36.68,
+   35.55,
+   36.02,
+   584411
+  ],
+  [
+   "2026-10-19",
+   36.07,
+   36.275,
+   34.57,
+   35.09,
+   906898
+  ],
+  [
+   "2026-10-20",
+   34.92,
+   36.45,
+   34.92,
+   35.46,
+   1217207
+  ],
+  [
+   "2026-10-21",
+   35.8,
+   36.83,
+   35.67,
+   36.82,
+   1308571
+  ],
+  [
+   "2026-10-22",
+   36.2,
+   36.43,
+   35.35,
+   36.12,
+   1377610
+  ],
+  [
+   "2026-10-23",
+   35.7,
+   38.06,
+   35.64,
+   37.91,
+   996142
+  ],
+  [
+   "2026-10-26",
+   35.84,
+   35.9,
+   33.66,
+   35.35,
+   1981805
+  ],
+  [
+   "2026-10-27",
+   35.86,
+   36.33,
+   34.92,
+   35.14,
+   1154211
+  ],
+  [
+   "2026-10-28",
+   34.97,
+   35.185,
+   33.3935,
+   33.84,
+   1185504
+  ],
+  [
+   "2026-10-29",
+   34.04,
+   34.53,
+   33.08,
+   33.73,
+   1281585
+  ],
+  [
+   "2026-10-30",
+   33.11,
+   33.42,
+   32.0202,
+   32.3,
+   1467387
+  ],
+  [
+   "2026-11-02",
+   32.62,
+   32.84,
+   30.79,
+   31.48,
+   1139076
+  ],
+  [
+   "2026-11-03",
+   31.25,
+   31.83,
+   30.72,
+   31.48,
+   1054220
+  ],
+  [
+   "2026-11-04",
+   31.76,
+   32.6,
+   30.65,
+   30.95,
+   1417493
+  ],
+  [
+   "2026-11-05",
+   30.87,
+   30.87,
+   29.43,
+   29.9,
+   1668904
+  ],
+  [
+   "2026-11-06",
+   30.19,
+   31.03,
+   29.31,
+   29.44,
+   839421
+  ],
+  [
+   "2026-11-09",
+   29.56,
+   30.56,
+   29.26,
+   30.4,
+   727264
+  ],
+  [
+   "2026-11-10",
+   30.14,
+   30.15,
+   29.35,
+   29.91,
+   335391
+  ],
+  [
+   "2026-11-11",
+   29.96,
+   30.19,
+   29.42,
+   29.87,
+   660548
+  ],
+  [
+   "2026-11-12",
+   29.46,
+   30.811,
+   28.52,
+   29.04,
+   1097452
+  ],
+  [
+   "2026-11-13",
+   28.95,
+   30.07,
+   28.62,
+   29.75,
+   891911
+  ],
+  [
+   "2026-11-16",
+   29.33,
+   29.385,
+   28.175,
+   28.2,
+   788771
+  ],
+  [
+   "2026-11-17",
+   28.345,
+   28.88,
+   27.69,
+   28.53,
+   1505369
+  ],
+  [
+   "2026-11-18",
+   28.35,
+   28.86,
+   27.31,
+   27.78,
+   1411467
+  ],
+  [
+   "2026-11-19",
+   28.01,
+   28.24,
+   26.05,
+   26.07,
+   1226416
+  ],
+  [
+   "2026-11-20",
+   25.04,
+   26.58,
+   25.03,
+   25.29,
+   1697694
+  ],
+  [
+   "2026-11-23",
+   26.55,
+   27.4,
+   26.24,
+   26.62,
+   1474940
+  ],
+  [
+   "2026-11-24",
+   25.97,
+   26.89,
+   25.565,
+   25.66,
+   2161421
+  ],
+  [
+   "2026-11-25",
+   25.33,
+   27.05,
+   24.66,
+   26.66,
+   2034107
+  ],
+  [
+   "2026-11-27",
+   28.68,
+   29.29,
+   27.94,
+   28.08,
+   1630531
+  ],
+  [
+   "2026-11-30",
+   28.575,
+   29.45,
+   28.53,
+   29.2,
+   2007105
+  ],
+  [
+   "2026-12-01",
+   29.35,
+   29.57,
+   27.145,
+   27.25,
+   1783550
+  ],
+  [
+   "2026-12-02",
+   27.3,
+   27.36,
+   25.86,
+   26.64,
+   1668621
+  ],
+  [
+   "2026-12-03",
+   26.26,
+   26.64,
+   25.86,
+   26.32,
+   1330053
+  ],
+  [
+   "2026-12-04",
+   26.175,
+   27.5,
+   25.58,
+   27.37,
+   1500569
+  ],
+  [
+   "2026-12-07",
+   27.37,
+   27.6,
+   26.46,
+   26.7,
+   588699
+  ],
+  [
+   "2026-12-08",
+   26.54,
+   26.89,
+   26.19,
+   26.79,
+   461131
+  ],
+  [
+   "2026-12-09",
+   27.06,
+   28,
+   26.43,
+   27.26,
+   798221
+  ],
+  [
+   "2026-12-10",
+   26.72,
+   28.21,
+   26.63,
+   27.75,
+   1388439
+  ],
+  [
+   "2026-12-11",
+   28.09,
+   28.4,
+   27.49,
+   28.09,
+   1320185
+  ],
+  [
+   "2026-12-14",
+   28.44,
+   28.885,
+   28.07,
+   28.11,
+   1269611
+  ],
+  [
+   "2026-12-15",
+   28.55,
+   30.08,
+   28.145,
+   29.82,
+   1898696
+  ],
+  [
+   "2026-12-16",
+   30.65,
+   31.1895,
+   29.26,
+   29.65,
+   2094921
+  ],
+  [
+   "2026-12-17",
+   30.025,
+   32.21,
+   29.86,
+   30.8,
+   2327758
+  ],
+  [
+   "2026-12-18",
+   30.79,
+   32.32,
+   30.6,
+   32,
+   2206795
+  ],
+  [
+   "2026-12-21",
+   32.47,
+   32.88,
+   31.51,
+   32.24,
+   1677761
+  ],
+  [
+   "2026-12-22",
+   32.19,
+   32.92,
+   31.87,
+   32.52,
+   1643381
+  ],
+  [
+   "2026-12-23",
+   32.35,
+   32.7,
+   31.9,
+   32.07,
+   1161630
+  ],
+  [
+   "2026-12-24",
+   32.31,
+   32.44,
+   31.66,
+   31.96,
+   317389
+  ]
+ ]
+}
